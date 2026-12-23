@@ -1,0 +1,18 @@
+{"text": "Please email the invoice to jordan.reyes@example.com by Friday.", "pii": ["jordan.reyes@example.com"]}
+{"text": "My card is 4111 1111 1111 1111, expiry next March.", "pii": ["4111 1111 1111 1111"]}
+{"text": "Call me back on (512) 555-0142 after lunch.", "pii": ["(512) 555-0142"]}
+{"text": "Her SSN is 123-45-6789 and she needs the form today.", "pii": ["123-45-6789"]}
+{"text": "Wire it to GB82 WEST 1234 5698 7654 32, reference April rent.", "pii": ["GB82 WEST 1234 5698 7654 32"]}
+{"text": "Patient born on 03/14/1962 reports chest pain on exertion.", "pii": ["03/14/1962"]}
+{"text": "Ship to 742 Evergreen Terrace Drive before the holidays.", "pii": ["742 Evergreen Terrace Drive"]}
+{"text": "Maria Lopez asked to move her appointment to Thursday.", "pii": ["Maria Lopez"], "names": ["Maria Lopez"]}
+{"text": "MRN: A1029384 admitted for observation overnight.", "pii": ["A1029384"]}
+{"text": "The login came from 203.0.113.77 at 3am.", "pii": ["203.0.113.77"]}
+{"text": "International line: +44 20 7946 0958, ask for accounts.", "pii": ["+44 20 7946 0958"]}
+{"text": "We have 12 rooms free on 2027-01-15 at $189 a night.", "pii": []}
+{"text": "Order 4111 was shipped in 3 boxes weighing 1111 grams.", "pii": []}
+{"text": "Version 10.2.3.4000 fixed the calendar sync bug.", "pii": []}
+{"text": "Our team grew from 8 to 40 people across 12 countries in 2026.", "pii": []}
+{"text": "The meeting is at 10:30 in room 204, bring the Q3 report.", "pii": []}
+{"text": "Invoice total 1,234.56 due within 30 days of 01/15/2027.", "pii": []}
+{"text": "Tracking number 1Z999AA10123456784 shows it left Memphis.", "pii": []}
